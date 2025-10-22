@@ -4,5 +4,7 @@ public class Main {
 
         System.out.println("jeg skubber til jeg Bash ");
         System.out.println("hejsa vi skubber til vi varme");
+        System.out.println("hejsa vi skubber til vi varme");
+        System.out.println("hejsa vi skubber til vi varme");
     }
 }
